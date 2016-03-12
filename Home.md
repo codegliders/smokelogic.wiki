@@ -14,5 +14,6 @@ Activate register button in resources/views/auth/register.blade.php (remove html
 
 Access website/auth/register to register as a new user.
 
-That's it!
+Enjoy!
 
+![SmokeLogic screenshot](http://www.metamatic.it/wp-content/uploads/2015/11/Screenshot-from-2016-03-12-105904-300x298.png)
