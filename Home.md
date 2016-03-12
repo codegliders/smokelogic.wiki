@@ -1,6 +1,6 @@
 Welcome to the smokelogic wiki!
 
-### Install instructions:### 
+### Install instructions:
 Download repository
 Create a virtualhost in your web server pointing documentRoot to the project /public folder.
 
@@ -9,8 +9,8 @@ Put database settings in the .env file in the root folder
 Run migrations:
 `php artisan migrate`
 
-activate register button in resources/views/auth/register.blade.php
-access website/auth/register to register as a new user.
+activate register button in resources/views/auth/register.blade.php.
+Access website/auth/register to register as a new user.
 
 That's it!
 
