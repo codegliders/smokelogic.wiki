@@ -9,7 +9,7 @@ Put database settings in the .env file in the root folder
 Run migrations:
 `php artisan migrate`
 
-activate register button in resources/views/auth/register.blade.php.
+Activate register button in resources/views/auth/register.blade.php (remove html attr `disabled="true"`).
 
 Access website/auth/register to register as a new user.
 
