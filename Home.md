@@ -10,6 +10,7 @@ Run migrations:
 `php artisan migrate`
 
 activate register button in resources/views/auth/register.blade.php.
+
 Access website/auth/register to register as a new user.
 
 That's it!
